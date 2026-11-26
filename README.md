@@ -7,9 +7,7 @@
 [![Tiktok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@deridev2)
 ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
 
-![Dery GitHub stats](https://github-readme-stats.vercel.app/api?username=Deydev&show_icons=true&theme=highcontrast)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Deridev&hide_progress=true)
 
 ## Tecnologias do Meu dia a Dia
 
